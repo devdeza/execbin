@@ -5,6 +5,7 @@
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
+    "test_mode_text": "(_BACKEND_SERVER_IN_TEST_MODE_)",
     "description": "A new Flutter project.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
@@ -33,3 +34,4 @@
         }
     ]
 }
+
